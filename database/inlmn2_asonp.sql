@@ -112,8 +112,8 @@ SHOW CREATE TABLE visit;
 -- -----------------------------------------------------
 -- Uppgift 5 – Försök bryta mot reglerna (felmeddelanden i .md-filen)
 -- Bortkommenterade så att filen kan köras i sin helhet.
--- OBS: 5a och 5d använder kolumnen pet.species och måste köras före fördjupningen,
--- (uppgift 9), där kolumnen ersätts av species_id.
+-- OBS: 5a och 5d använder kolumnen pet.species och måste köras före uppgift 9,
+-- där kolumnen ersätts av species_id.
 -- -----------------------------------------------------
 
 -- 5a) FOREIGN KEY: djur med en ägare som inte finns

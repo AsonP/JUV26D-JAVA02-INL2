@@ -1,0 +1,14 @@
+# Byggfiler från Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Lokala hemligheter
+.env
+
+# Operativsystem
+.DS_Store
+Thumbs.db
